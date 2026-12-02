@@ -24,7 +24,8 @@ class MainActivity : AppCompatActivity() {
         val dataDescription = resources.getStringArray(R.array.menu_description)
         val dataPhoto = resources.obtainTypedArray(R.array.data_photo)
         val listMenu = ArrayList<Menu>()
-        for (i in dataName.indices) {
+        val count = minOf(dataName.size, dataDescription.size, dataPhoto.length())
+        for (i in 0 until count) {
             val menu = Menu(dataName[i], dataDescription[i], dataPhoto.getResourceId(i, -1))
             listMenu.add(menu)
         }

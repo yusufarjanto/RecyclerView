@@ -6,7 +6,7 @@ plugins {
 android {
     namespace = "com.yudev.recyclerview"
     compileSdk {
-        version = release(36) {
+        version = release(37) {
             minorApiLevel = 1
         }
     }

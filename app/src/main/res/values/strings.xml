@@ -3,6 +3,7 @@
 
     <string name="food_name">Nama Makanan</string>
     <string name="deskripsi_menu">Deskripsi menu</string>
+    <string name="gambar_menu">Gambar menu</string>
     <string-array name="menu_name">
         <item>Rendang</item>
         <item>Nasi Goreng</item>
@@ -21,6 +22,8 @@
         <item>Soto ayam berkuah bening dengan aroma rempah harum seperti kayu manis, cengkeh, dan kapulaga, disajikan bersama perkedel kentang dan suwiran daging ayam.</item>
         <item>Salad tradisional khas Betawi yang terdiri dari campuran sayuran rebus, tahu, tempe, dan telur yang disiram dengan saus kacang gurih manis serta taburan kerupuk.</item>
         <item>Olahan nangka muda khas Yogyakarta yang dimasak lama dengan gula jawa dan santan hingga manis, disajikan bersama sambal krecek dan opor ayam.</item>
+        <item>Masakan sup daging sapi berkuah hitam pekat khas Jawa Timur yang kaya rempah dengan penggunaan kluwek sebagai bumbu utamanya.</item>
+        <item>Lauk khas Bali berupa ayam utuh yang diisi bumbu rempah komplit khas Bali kemudian dipanggang atau dikukus hingga empuk dan meresap.</item>
     </string-array>
     <integer-array name="data_photo">
         <item>@drawable/rendang</item>

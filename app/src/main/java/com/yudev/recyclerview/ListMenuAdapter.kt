@@ -1,5 +1,6 @@
 
 package com.yudev.recyclerview
+import android.content.Intent
 import android.view.View
 import android.view.LayoutInflater
 import android.view.ViewGroup
@@ -7,7 +8,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.recyclerview.widget.RecyclerView
-
+import kotlin.jvm.java
 
 
 class ListMenuAdapter(private val listMenu: ArrayList<Menu>) :
@@ -31,7 +32,16 @@ class ListMenuAdapter(private val listMenu: ArrayList<Menu>) :
         holder.tvName.text = name
         holder.tvDescription.text = description
         holder.itemView.setOnClickListener {
-            Toast.makeText(holder.itemView.context,"Menu yang kamu pilih $name", Toast.LENGTH_SHORT).show()
+
+            val context = holder.itemView.context
+
+            val intent = Intent(context, DetailActivity::class.java)
+            // Mengirim data nama, deskripsi, dan foto
+            intent.putExtra("EXTRA_NAME", name)
+            intent.putExtra("EXTRA_DESCRIPTION", description)
+            intent.putExtra("EXTRA_PHOTO", photo)
+
+            context.startActivity(intent)
         }
     }
 
